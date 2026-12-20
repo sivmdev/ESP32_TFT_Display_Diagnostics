@@ -1,0 +1,23 @@
+# Arduino / embedded build output
+build/
+output/
+.pio/
+
+# Compiled artifacts
+*.o
+*.a
+*.elf
+*.bin
+*.hex
+*.map
+*.d
+
+# IDE / editor state
+.vscode/
+.idea/
+*.workspace
+*.sublime-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
